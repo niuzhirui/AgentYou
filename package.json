@@ -1,0 +1,47 @@
+{
+  "name": "agent-you",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AgentYou owns You's persona, life state, mind, chat behavior, and channel-neutral actions.",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "status": "node ./src/cli/status.mjs",
+    "daemon": "node ./src/runtime/daemon.mjs",
+    "daemon:once": "node ./src/runtime/daemon.mjs --once",
+    "daily:pipeline": "node ./src/cli/daily-pipeline.mjs",
+    "chat:active": "node ./src/cli/active-chat.mjs",
+    "chat:passive": "node ./src/cli/passive-chat.mjs",
+    "context:replay": "node ./src/cli/replay-context-compaction.mjs",
+    "debug:chat:passive": "node ./src/cli/passive-chat.mjs",
+    "provider": "node ./src/cli/provider.mjs",
+    "auth:status": "node ./src/cli/auth-openai-oauth.mjs status",
+    "auth:accounts": "node ./src/cli/auth-openai-oauth.mjs accounts",
+    "auth:login": "node ./src/cli/auth-openai-oauth.mjs login --open",
+    "auth:copy-codex": "node ./src/cli/auth-openai-oauth.mjs copy-codex",
+    "auth:primary": "node ./src/cli/auth-openai-oauth.mjs primary",
+    "auth:remove": "node ./src/cli/auth-openai-oauth.mjs remove",
+    "auth:refresh": "node ./src/cli/auth-openai-oauth.mjs refresh",
+    "auth:logout": "node ./src/cli/auth-openai-oauth.mjs logout",
+    "auth:deepseek:status": "node ./src/cli/auth-deepseek.mjs status",
+    "auth:deepseek:set": "node ./src/cli/auth-deepseek.mjs set",
+    "auth:deepseek:logout": "node ./src/cli/auth-deepseek.mjs logout",
+    "auth:xai:status": "node ./src/cli/auth-xai-oauth.mjs status",
+    "auth:xai:login": "node ./src/cli/auth-xai-oauth.mjs login",
+    "auth:xai:login:manual": "node ./src/cli/auth-xai-oauth.mjs login:manual",
+    "auth:xai:logout": "node ./src/cli/auth-xai-oauth.mjs logout",
+    "auth:minimax:status": "node ./src/cli/auth-minimax.mjs status",
+    "auth:minimax:set": "node ./src/cli/auth-minimax.mjs set",
+    "auth:minimax:logout": "node ./src/cli/auth-minimax.mjs logout",
+    "voice:test": "node ./src/cli/voice-generate.mjs",
+    "capabilities:list": "node ./src/cli/capabilities.mjs list",
+    "lutopia": "node ./src/tools/lutopia-runtime/lutopia-cli.mjs",
+    "check": "node ./scripts/check-syntax.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "undici": "^8.3.0"
+  }
+}

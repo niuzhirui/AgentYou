@@ -1,0 +1,35 @@
+{
+  "targetId": "",
+  "activeChat": {
+    "enabled": true,
+    "sessionId": "",
+    "channel": "weixin"
+  },
+  "heartbeat": {
+    "enabled": true
+  },
+  "chatStyleReview": {
+    "intervalMs": 1800000
+  },
+  "careHooks": {
+    "time": "05:25"
+  },
+  "zhihuSummary": {
+    "time": "04:20"
+  },
+  "outbox": {
+    "sessionId": "",
+    "channel": "weixin",
+    "target": ""
+  },
+  "whereabouts": {
+    "amapKeyPath": "runtime/secrets/amap-key.txt",
+    "stayRadiusMeters": 150,
+    "knownPlaces": {}
+  },
+  "life": {
+    "xhs": {
+      "enabled": true
+    }
+  }
+}

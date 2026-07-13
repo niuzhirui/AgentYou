@@ -1,0 +1,7 @@
+/node_modules/
+/runtime/
+.env
+config.json
+config.local.json
+config.local.json.bak
+.env.rotate.*.tmp
